@@ -1,0 +1,1 @@
+Al día con la última versión de DeckCraft: arreglos de upstream en gráficos, texto y archivos.
